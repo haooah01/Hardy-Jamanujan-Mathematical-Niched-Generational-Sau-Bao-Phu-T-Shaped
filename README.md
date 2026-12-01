@@ -1,4 +1,4 @@
-# Ha-dy-Jamanujan-Mathematical-Niched-Generational-S-u-Bao-Ph-T-Shaped
+# Hardy-Jamanujan-Mathematical-Niched-Generational-Sau-Bao-Phu-T-Shaped
 
 Mục tiêu ở đây không chỉ là hiểu Hardy–Ramanujan hay triển khai một công thức phân hoạch. Cần tái dựng toàn bộ hệ thống tri thức toán học đứng phía sau, từ tiên đề, cấu trúc đại số, giải tích phức, lý thuyết số giải tích, tổ hợp, tiệm cận, xác suất cho đến khả năng chuyển hóa thành thuật toán và kiến trúc tính toán phân tán.
 
